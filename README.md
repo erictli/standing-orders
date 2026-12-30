@@ -2,8 +2,8 @@
 
 Standing Orders is a free real-time strategy game set in post-apocalyptic San Francisco, inspired by Age of Empires II. You play against the computer, and a match can last over an hour.
 
-- [Play in your browser](https://standing-orders-game.vercel.app)
-- [Download for Mac](https://github.com/erictli/standing-orders/releases/latest/download/Standing-Orders.dmg) (168 MB)
+- [Play in your browser](https://standingorders.ericli.io)
+- [Download for Mac](https://github.com/erictli/standing-orders/releases/latest/download/Standing-Orders.dmg) (170 MB)
 
 ## The Mac app
 
